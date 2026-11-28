@@ -1,0 +1,17 @@
+{
+  "name": "ProfGy – Personal Branding for Professionals",
+  "short_name": "ProfGy",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#050507",
+  "background_color": "#050507",
+  "display": "standalone",
+  "start_url": "/",
+  "orientation": "portrait"
+}
